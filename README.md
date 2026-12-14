@@ -35,7 +35,6 @@
 
 - 👻 **[VeilRender](https://github.com/Oaklight/veilrender)** - Headless browser rendering API with stealth capabilities — self-hostable via Docker or pip
 - 🔎 **[searxng-bm25-reranker](https://github.com/Oaklight/searxng-bm25-reranker)** - BM25 and semantic reranking plugins for SearXNG; available via pip or Docker
-  [![PyPI bm25](https://img.shields.io/pypi/dm/searxng-bm25-reranker?label=bm25%20downloads)](https://pypi.org/project/searxng-bm25-reranker/) [![PyPI sem](https://img.shields.io/pypi/dm/searxng-sem-reranker?label=sem%20downloads)](https://pypi.org/project/searxng-sem-reranker/) [![Docker pulls](https://img.shields.io/docker/pulls/oaklight/searxng?label=docker%20pulls)](https://hub.docker.com/r/oaklight/searxng)
 - 🍃 **[tinyleaf](https://github.com/Oaklight/tinyleaf)** - Tiny, local-first, browser-based TeX editor with PDF preview and Git tools
 - 🧩 **[zerodep](https://github.com/Oaklight/zerodep)** - Zero-dependency Python utilities and an empirical study of stdlib-only library design
 - 🐍 **[snugpy](https://github.com/Oaklight/snugpy)** - Build and measure compact, full-compatibility CPython distributions
